@@ -23,6 +23,7 @@
 ## Selected Projects
 
 ### [Cogic](https://github.com/ppsssj/Cogic)
+
 TypeScript·JavaScript 코드 구조와 관계를 그래프로 분석·탐색하는 VS Code 확장 프로그램입니다.
 
 - AST 기반 코드 분석과 호출·참조·데이터 흐름 관계 탐색
@@ -31,7 +32,7 @@ TypeScript·JavaScript 코드 구조와 관계를 그래프로 분석·탐색하
 
 `TypeScript` `React` `VS Code Extension API` `AST`
 
-[Repository](https://github.com/ppsssj/Cogic) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=ppsssj.cogic)
+[Repository](https://github.com/ppsssj/Cogic) · [Landing Page](https://cogic-web.vercel.app/) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=ppsssj.cogic) 
 
 ### [Peephole](https://github.com/The-peephole/peephole)
 GitHub 저장소를 로컬에 직접 clone하지 않고 미리보기·분석할 수 있도록 개발 중인 도구입니다.
