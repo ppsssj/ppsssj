@@ -88,6 +88,8 @@ GitHub 저장소를 로컬에 직접 clone하지 않고 미리보기·분석할 
 
 ## Awards
 
+
+- **2026 SCHU AI·SW Festival 연계 학과 우수상** — Cogic
 - **2025 BLEP 데이터 활용 경진대회 장려상** — Traffic Noise Prediction
 - **2025 한국데이터사이언스학회 최우수 논문상** — Traffic Noise Prediction
 
