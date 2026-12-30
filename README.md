@@ -9,16 +9,16 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ppsssj/Cogic"><img src="https://raw.githubusercontent.com/ppsssj/PortFolio_ppsssj-2/ffd5555b3f9dc21476f8559c062206ac95c192f2/public/assets/Cogic/cogic-card-poster.jpg" width="330" alt="Cogic 코드 구조 그래프 화면" /></a><br />
+<a href="https://github.com/ppsssj/Cogic"><img src="assets/cogic.gif" width="340" alt="Cogic 코드 구조 그래프 화면" /></a><br />
 <strong><a href="https://github.com/ppsssj/Cogic">Cogic</a></strong><br />
 코드를 지도처럼 탐색하는 VS Code 확장 프로그램.<br />
 <code>TypeScript</code> <code>React</code> <code>WebGL</code> <code>AST</code>
 <br /><a href="https://cogic-web.vercel.app/">소개</a> · <a href="https://marketplace.visualstudio.com/items?itemName=ppsssj.cogic">Marketplace</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/The-peephole/peephole"><img src="https://raw.githubusercontent.com/ppsssj/PortFolio_ppsssj-2/ffd5555b3f9dc21476f8559c062206ac95c192f2/public/assets/Peephole/peephole-card-poster.jpg" width="330" alt="Peephole 저장소 분석 화면" /></a><br />
+<a href="https://github.com/The-peephole/peephole"><img src="assets/peephole.gif" width="340" alt="Peephole 저장소 분석 화면" /></a><br />
 <strong><a href="https://github.com/The-peephole/peephole">Peephole</a></strong><br />
-GitHub 저장소의 구조와 실행 가능성을 분석하는 개발자 도구.<br />
+GitHub 저장소의 구조와 실행 가능성을 분석하는 Chrome 확장 프로그램.<br />
 <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>gVisor</code>
 <br /><sub>원격 미리보기 운영 일시 중단</sub>
 <br /><a href="https://chromewebstore.google.com/detail/peephole/fieofkhijgngfoflgpkbghbkaidhdgel">Chrome Web Store</a>
@@ -26,7 +26,7 @@ GitHub 저장소의 구조와 실행 가능성을 분석하는 개발자 도구.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ppsssj/CarScope"><img src="https://raw.githubusercontent.com/ppsssj/PortFolio_ppsssj-2/ffd5555b3f9dc21476f8559c062206ac95c192f2/public/assets/CarScope/vehicle-home.webp" width="330" alt="차보담 3D 차량 점검 화면" /></a><br />
+<a href="https://github.com/ppsssj/CarScope"><img src="assets/carscope.gif" width="340" alt="차보담 3D 차량 점검 화면" /></a><br />
 <strong><a href="https://github.com/ppsssj/CarScope">차보담 (CarScope)</a></strong><br />
 3D 차량과 모바일 웹을 연결하는 인터랙티브 점검 서비스.<br />
 <code>Three.js</code> <code>React</code> <code>Kotlin</code>
@@ -34,7 +34,7 @@ GitHub 저장소의 구조와 실행 가능성을 분석하는 개발자 도구.
 <br /><a href="https://ppsssj.is-a.dev/projects/carscope">Case Study</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ppsssj/GraphMind-monorepo"><img src="https://raw.githubusercontent.com/ppsssj/PortFolio_ppsssj-2/ffd5555b3f9dc21476f8559c062206ac95c192f2/public/assets/GraphMind/direct-manipulation-poster.jpg" width="330" alt="GraphMind 인터랙티브 그래프 화면" /></a><br />
+<a href="https://github.com/ppsssj/GraphMind-monorepo"><img src="assets/graphmind.gif" width="340" alt="GraphMind 인터랙티브 그래프 화면" /></a><br />
 <strong><a href="https://github.com/ppsssj/GraphMind-monorepo">GraphMind</a></strong><br />
 수식과 데이터를 2D·3D로 탐색하는 수학 워크스페이스.<br />
 <code>React</code> <code>React Three Fiber</code> <code>Spring Boot</code>
