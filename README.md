@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ppsssj.vercel.app/"><strong>Portfolio</strong></a>
+  <a href="https://ppsssj.is-a.dev/"><strong>Portfolio</strong></a>
   ·
   <a href="https://github.com/ppsssj?tab=repositories"><strong>Repositories</strong></a>
   ·
@@ -35,11 +35,13 @@ TypeScript·JavaScript 코드 구조와 관계를 그래프로 분석·탐색하
 [Repository](https://github.com/ppsssj/Cogic) · [Landing Page](https://cogic-web.vercel.app/) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=ppsssj.cogic) 
 
 ### [Peephole](https://github.com/The-peephole/peephole)
-GitHub 저장소를 로컬에 직접 clone하지 않고 미리보기·분석할 수 있도록 개발 중인 도구입니다.
+GitHub 저장소를 clone하지 않고 구조와 실행 가능 여부를 살펴보는 Chrome 확장 프로그램입니다.
 
-- Chrome 확장 프로그램과 서버 실행 환경을 연결하는 저장소 미리보기
-- 격리 실행 환경과 프리뷰 수명 주기 관리
-- 외부 API 오류 처리 및 운영 검증을 통한 안정성 개선
+- 프레임워크·패키지 매니저·빌드 방법과 실행을 막는 요인 분석 — **현재 사용 가능 (v0.3.1)**
+- 브랜치·하위 폴더 선택과 GitHub 화면에 맞춘 Chrome Side Panel
+- 격리 환경(gVisor)에서 실행하는 원격 미리보기 구현 — **현재 운영 일시 중단**
+
+`TypeScript` `React` `Chrome Extension` `Node.js` `PostgreSQL`
 
 [Repository](https://github.com/The-peephole/peephole) · [Chrome Web Store](https://chromewebstore.google.com/detail/peephole/fieofkhijgngfoflgpkbghbkaidhdgel)
 
@@ -58,6 +60,7 @@ GitHub 저장소를 로컬에 직접 clone하지 않고 미리보기·분석할 
 
 | Project | Description | Technologies |
 | --- | --- | --- |
+| [차보담 (CarScope)](https://github.com/ppsssj/CarScope) | 차량 화면의 3D 모델에서 부품을 찾고 휴대폰으로 이어서 직접 점검하는 서비스. 현대자동차그룹 AppDev Challenge 출품작 (에뮬레이터 검증) | Kotlin · Three.js · React · TypeScript · Node.js |
 | [InfiniteDesk](https://github.com/ppsssj/InfiniteDesk) | Windows 앱을 공간형 캔버스에서 배치하고 실제 창에 레이아웃을 적용하는 작업공간 도구 | Electron · React · Windows API · DWM |
 | [PrismDesign](https://github.com/ppsssj/PrismDesign) | 노드를 연결해 실시간 비주얼 파이프라인을 구성하는 웹 기반 비주얼 프로그래밍 환경 | React · React Flow · Canvas · MediaPipe |
 | [Git-Reflow](https://github.com/ppsssj/git-reflow) | 웹에서 설계한 UI 템플릿을 실제 GitHub 화면에 적용하는 커스터마이징 도구 | React · TypeScript · Node.js · Chrome Extension |
@@ -69,8 +72,8 @@ GitHub 저장소를 로컬에 직접 clone하지 않고 미리보기·분석할 
   병원 CT 장비 관리 웹 서비스의 프론트엔드 개발, 서비스 기획 및 프로젝트 관리  
   React·MUI 기반 장비 관리, 센서 모니터링 및 이상 알림 기능 개발
 
-- **AICS Lab · 학부연구생** | 2025.09–Present  
-  AI 논문 리뷰·세미나, 교통 시뮬레이션 관련 연구(GINE + NSGAⅡ) 및 연구실 웹 시스템 개발
+- **AICS Lab · 학부연구생** | 2025.09–2026.12  
+  AI 논문 리뷰·세미나, 교통 시뮬레이션 관련 연구(GINE + NSGA-II) 및 연구실 웹 시스템 개발
 
 - **멋쟁이사자처럼 · 운영진** | 2025  
   프론트엔드 교육 및 아이디어톤·해커톤 운영
